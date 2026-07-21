@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply to SGRP - Scotland Glasgow Roleplay</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">SGRP</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="rules.html">Rules</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="apply.html">Apply Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Apply to SGRP</h1>
+    </div>
+
+    <div class="container page-content">
+        <div class="success-message" id="successMessage">
+            ✓ Your application has been submitted successfully! We'll review it and contact you via Discord within 48 hours.
+        </div>
+
+        <p>Thank you for your interest in joining Scotland Glasgow Roleplay! Please fill out this application form carefully. We review all applications and will contact you via Discord within 48 hours.</p>
+
+        <form id="applicationForm">
+            <h2>Personal Information</h2>
+            
+            <div class="form-group">
+                <label for="username">Discord Username *</label>
+                <input type="text" id="username" name="username" required placeholder="e.g., YourName#1234">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="firstName">First Name *</label>
+                    <input type="text" id="firstName" name="firstName" required placeholder="John">
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Last Name *</label>
+                    <input type="text" id="lastName" name="lastName" required placeholder="Smith">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="age">Age *</label>
+                    <input type="number" id="age" name="age" required min="18" placeholder="18+">
+                </div>
+                <div class="form-group">
+                    <label for="timezone">Timezone *</label>
+                    <select id="timezone" name="timezone" required>
+                        <option value="">Select your timezone</option>
+                        <option value="GMT">GMT (UK)</option>
+                        <option value="CET">CET (Central Europe)</option>
+                        <option value="EST">EST (Eastern US)</option>
+                        <option value="CST">CST (Central US)</option>
+                        <option value="MST">MST (Mountain US)</option>
+                        <option value="PST">PST (Pacific US)</option>
+                        <option value="AEST">AEST (Australia)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="your@email.com">
+            </div>
+
+            <h2>Gaming Experience</h2>
+
+            <div class="form-group">
+                <label for="erlcExp">ER:LC Experience *</label>
+                <select id="erlcExp" name="erlcExp" required>
+                    <option value="">Select your experience level</option>
+                    <option value="beginner">Beginner (Less than 20 hours)</option>
+                    <option value="intermediate">Intermediate (20-100 hours)</option>
+                    <option value="advanced">Advanced (100-500 hours)</option>
+                    <option value="expert">Expert (500+ hours)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="othServers">Other Roleplay Servers *</label>
+                <textarea id="othServers" name="othServers" placeholder="List any other roleplay servers you've played on..."></textarea>
+            </div>
+
+            <h2>Department Application</h2>
+
+            <div class="form-group">
+                <label for="department">Which department are you applying for? *</label>
+                <select id="department" name="department" required onchange="updateDepartmentInfo()">
+                    <option value="">Select a department</option>
+                    <option value="police">Police Scotland</option>
+                    <option value="fire">Scottish Fire & Rescue</option>
+                    <option value="medical">NHS Scotland - Ambulance</option>
+                    <option value="civilian">Civilian Business</option>
+                    <option value="creator">Content Creator</option>
+                    <option value="staff">Server Staff</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="inGameName">Desired In-Game Character Name *</label>
+                <input type="text" id="inGameName" name="inGameName" required placeholder="e.g., John McTavish">
+            </div>
+
+            <div class="form-group">
+                <label for="motivation">Why do you want to join SGRP? *</label>
+                <textarea id="motivation" name="motivation" required placeholder="Tell us what attracts you to our server and what you hope to experience..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="experience">Describe your roleplay experience *</label>
+                <textarea id="experience" name="experience" required placeholder="Share your experience with roleplay and emergency services..."></textarea>
+            </div>
+
+            <div id="deptSpecific"></div>
+
+            <h2>Commitment</h2>
+
+            <div class="form-group">
+                <label for="playtime">How many hours per week can you commit? *</label>
+                <select id="playtime" name="playtime" required>
+                    <option value="">Select commitment level</option>
+                    <option value="5">Less than 5 hours</option>
+                    <option value="10">5-10 hours</option>
+                    <option value="20">10-20 hours</option>
+                    <option value="40">20+ hours</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="references">Any references in the community?</label>
+                <input type="text" id="references" name="references" placeholder="Leave empty if none">
+            </div>
+
+            <h2>Agreement</h2>
+
+            <div class="form-group" style="margin-bottom: 2rem;">
+                <input type="checkbox" id="rulesAgree" name="rulesAgree" required style="width: auto; margin-right: 0.5rem;">
+                <label for="rulesAgree" style="display: inline; margin-bottom: 0;">I have read and agree to follow all server rules *</label>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 2rem;">
+                <input type="checkbox" id="codeAgree" name="codeAgree" required style="width: auto; margin-right: 0.5rem;">
+                <label for="codeAgree" style="display: inline; margin-bottom: 0;">I understand the community code of conduct *</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 1.1rem;">Submit Application</button>
+        </form>
+    </div>
+
+    <script>
+        const departmentQuestions = {
+            police: `
+                <h3>Police Scotland Application</h3>
+                <div class="form-group">
+                    <label for="policeMotiv">Why do you want to join Police Scotland?</label>
+                    <textarea id="policeMotiv" name="policeMotiv" placeholder="What appeals to you about law enforcement?"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="policeExp">Have you worked in law enforcement or security before?</label>
+                    <textarea id="policeExp" name="policeExp" placeholder="Tell us about any relevant experience..."></textarea>
+                </div>
+            `,
+            fire: `
+                <h3>Scottish Fire & Rescue Application</h3>
+                <div class="form-group">
+                    <label for="fireMotiv">Why do you want to join Scottish Fire & Rescue?</label>
+                    <textarea id="fireMotiv" name="fireMotiv" placeholder="What appeals to you about firefighting?"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="fireExp">Do you have any emergency response or medical training?</label>
+                    <textarea id="fireExp" name="fireExp" placeholder="Tell us about your qualifications..."></textarea>
+                </div>
+            `,
+            medical: `
+                <h3>NHS Scotland - Ambulance Application</h3>
+                <div class="form-group">
+                    <label for="medMotiv">Why do you want to join NHS Scotland?</label>
+                    <textarea id="medMotiv" name="medMotiv" placeholder="What appeals to you about medical services?"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="medExp">Do you have medical training or experience?</label>
+                    <textarea id="medExp" name="medExp" placeholder="Tell us about your medical background..."></textarea>
+                </div>
+            `,
+            civilian: `
+                <h3>Civilian Business Application</h3>
+                <div class="form-group">
+                    <label for="civMotiv">What type of business or role are you interested in?</label>
+                    <textarea id="civMotiv" name="civMotiv" placeholder="e.g., Taxi driver, Shop owner, Factory worker..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="civExp">Do you have any business or work experience?</label>
+                    <textarea id="civExp" name="civExp" placeholder="Tell us about your background..."></textarea>
+                </div>
+            `,
+            creator: `
+                <h3>Content Creator Application</h3>
+                <div class="form-group">
+                    <label for="creatorMotiv">What type of content will you create?</label>
+                    <textarea id="creatorMotiv" name="creatorMotiv" placeholder="Videos, streams, clips, etc..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="creatorPlatforms">What platforms do you use?</label>
+                    <input type="text" id="creatorPlatforms" name="creatorPlatforms" placeholder="YouTube, Twitch, TikTok, etc.">
+                </div>
+                <div class="form-group">
+                    <label for="creatorLinks">Your content links *</label>
+                    <textarea id="creatorLinks" name="creatorLinks" placeholder="YouTube/Twitch/TikTok links" required></textarea>
+                </div>
+            `,
+            staff: `
+                <h3>Server Staff Application</h3>
+                <div class="form-group">
+                    <label for="staffMotiv">Why do you want to become staff?</label>
+                    <textarea id="staffMotiv" name="staffMotiv" placeholder="Tell us why you'd be a good staff member..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="staffExp">Have you been staff on other servers?</label>
+                    <textarea id="staffExp" name="staffExp" placeholder="Tell us about your staff experience..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="staffPlaytime">Approximate hours played on SGRP *</label>
+                    <input type="number" id="staffPlaytime" name="staffPlaytime" placeholder="Minimum 100 hours required" required>
+                </div>
+            `
+        };
+
+        function updateDepartmentInfo() {
+            const dept = document.getElementById('department').value;
+            const deptSpecific = document.getElementById('deptSpecific');
+            
+            if (dept && departmentQuestions[dept]) {
+                deptSpecific.innerHTML = departmentQuestions[dept];
+            } else {
+                deptSpecific.innerHTML = '';
+            }
+        }
+
+        document.getElementById('applicationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Collect form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Here you would normally send this to a backend
+            console.log('Application submitted:', data);
+            
+            // Show success message
+            document.getElementById('successMessage').style.display = 'block';
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+            
+            // Reset form
+            this.reset();
+            document.getElementById('deptSpecific').innerHTML = '';
+            
+            // Hide message after 5 seconds
+            setTimeout(() => {
+                document.getElementById('successMessage').style.display = 'none';
+            }, 5000);
+        });
+    </script>
+</body>
+</html>

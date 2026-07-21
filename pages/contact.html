@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SGRP</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">SGRP</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="rules.html">Rules</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="apply.html">Apply Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Contact Us</h1>
+    </div>
+
+    <div class="container page-content">
+        <div class="form-row" style="margin-bottom: 3rem;">
+            <div>
+                <h2>Get in Touch</h2>
+                <p>Have questions or need to report an issue? Contact us through any of these channels:</p>
+                
+                <div style="background: #f8f9fa; padding: 2rem; border-radius: 8px; margin-top: 2rem;">
+                    <h3 style="color: #001f3f; margin-bottom: 1.5rem;">📞 Contact Information</h3>
+                    
+                    <div style="margin-bottom: 1.5rem;">
+                        <h4 style="color: #001f3f;">Discord Server</h4>
+                        <p><strong>Join our Discord:</strong> <a href="#" style="color: #00d4ff; text-decoration: none;">discord.gg/SGRP</a></p>
+                        <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">24/7 support and community chat</p>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <h4 style="color: #001f3f;">Email</h4>
+                        <p><strong>General Inquiries:</strong> <a href="mailto:info@sgrp.com" style="color: #00d4ff; text-decoration: none;">info@sgrp.com</a></p>
+                        <p><strong>Support:</strong> <a href="mailto:support@sgrp.com" style="color: #00d4ff; text-decoration: none;">support@sgrp.com</a></p>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <h4 style="color: #001f3f;">Social Media</h4>
+                        <p><strong>Twitter:</strong> <a href="#" style="color: #00d4ff; text-decoration: none;">@SGRPServer</a></p>
+                        <p><strong>YouTube:</strong> <a href="#" style="color: #00d4ff; text-decoration: none;">SGRP Official</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h2>Contact Form</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="contactName">Name *</label>
+                        <input type="text" id="contactName" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">Email *</label>
+                        <input type="email" id="contactEmail" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactDiscord">Discord Username *</label>
+                        <input type="text" id="contactDiscord" name="discord" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactSubject">Subject *</label>
+                        <select id="contactSubject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="support">Support Request</option>
+                            <option value="appeal">Ban Appeal</option>
+                            <option value="application">Application Question</option>
+                            <option value="bug">Bug Report</option>
+                            <option value="suggestion">Suggestion</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">Message *</label>
+                        <textarea id="contactMessage" name="message" required placeholder="Please describe your inquiry in detail..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+        <h2 style="text-align: center; margin-top: 3rem; margin-bottom: 2rem;">Frequently Asked Questions</h2>
+        
+        <div style="background: #f8f9fa; padding: 2rem; border-radius: 8px;">
+            <details style="margin-bottom: 1rem; cursor: pointer;">
+                <summary style="color: #001f3f; font-weight: bold; padding: 1rem; background: white; border-radius: 5px; user-select: none;">How long does application review take?</summary>
+                <p style="padding: 1rem; background: white; margin-top: 0.5rem; border-radius: 5px;">We typically review applications within 48 hours and will contact you via Discord with a decision.</p>
+            </details>
+
+            <details style="margin-bottom: 1rem; cursor: pointer;">
+                <summary style="color: #001f3f; font-weight: bold; padding: 1rem; background: white; border-radius: 5px; user-select: none;">What if I get banned?</summary>
+                <p style="padding: 1rem; background: white; margin-top: 0.5rem; border-radius: 5px;">You can appeal your ban through the Discord server. Submit an appeal with evidence and senior staff will review it within 7 days.</p>
+            </details>
+
+            <details style="margin-bottom: 1rem; cursor: pointer;">
+                <summary style="color: #001f3f; font-weight: bold; padding: 1rem; background: white; border-radius: 5px; user-select: none;">Can I play multiple characters?</summary>
+                <p style="padding: 1rem; background: white; margin-top: 0.5rem; border-radius: 5px;">Yes, you can have multiple characters, but they must maintain separate storylines and cannot interact with each other.</p>
+            </details>
+
+            <details style="margin-bottom: 1rem; cursor: pointer;">
+                <summary style="color: #001f3f; font-weight: bold; padding: 1rem; background: white; border-radius: 5px; user-select: none;">Is there a donation system?</summary>
+                <p style="padding: 1rem; background: white; margin-top: 0.5rem; border-radius: 5px;">We offer optional cosmetic donations to support server costs, but this does not provide gameplay advantages. Contact us for details.</p>
+            </details>
+
+            <details style="margin-bottom: 1rem; cursor: pointer;">
+                <summary style="color: #001f3f; font-weight: bold; padding: 1rem; background: white; border-radius: 5px; user-select: none;">What are server requirements?</summary>
+                <p style="padding: 1rem; background: white; margin-top: 0.5rem; border-radius: 5px;">SGRP runs on ER:LC, so you need a PC that meets ER:LC minimum requirements. Recommended specs include 8GB RAM and a decent graphics card.</p>
+            </details>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We\'ll get back to you as soon as possible.');
+            this.reset();
+        });
+    </script>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Scotland Glasgow Roleplay. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Discord</a>
+                <a href="#">Twitter</a>
+                <a href="#">YouTube</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
